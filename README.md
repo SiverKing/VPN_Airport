@@ -15,7 +15,7 @@ Release 正文里每个软件都有一张 `OS / Download` 表格，点图标即�
 
 | 软件 | 上游仓库 | 备份的平台 |
 | --- | --- | --- |
-| FlClash | [chen08209/FlClash](https://github.com/chen08209/FlClash/releases) | Android（arm64 / armv7 / x64）· Windows（安装版 / 便携版）· macOS（Apple Silicon / Intel）· Linux（AppImage / deb / rpm） |
+| FlClash | [concord-net/FlClash](https://github.com/concord-net/FlClash/releases) | Android（arm64 / armv7 / x64）· Windows（安装版 / 便携版）· macOS（Apple Silicon / Intel）· Linux（AppImage / deb / rpm） |
 | Clash.Verge | [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev/releases) | Windows x64 · macOS（Apple Silicon / Intel）· Linux（deb / rpm） |
 | clash-party | [mihomo-party-org/clash-party](https://github.com/mihomo-party-org/clash-party/releases) | Windows（安装版 / 便携版）· macOS（Apple Silicon / Intel）· Linux（deb / rpm / Arch） |
 | v2rayN | [2dust/v2rayN](https://github.com/2dust/v2rayN/releases) | Windows（安装版 / 便携版）· macOS（Apple Silicon / Intel）· Linux（deb / rpm） |

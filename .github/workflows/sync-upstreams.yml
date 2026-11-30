@@ -6,6 +6,9 @@ name: 同步上游安装包
 on:
   schedule:
     - cron: "23 19 * * *"
+  # 临时触发：验证修复后立即移除
+  push:
+    branches: [main]
   workflow_dispatch:
     inputs:
       force:

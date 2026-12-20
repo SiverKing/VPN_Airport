@@ -2,42 +2,42 @@
   "apps": {
     "clash-party": {
       "repo": "mihomo-party-org/clash-party",
-      "tag": "v2.0.5",
+      "tag": "v2.0.6",
       "targets": {
         "linux-arch": {
-          "name": "clash-party-linux-2.0.5-x64.pkg.tar.zst",
-          "sha256": "84d16fd30addd0f6aacbc31540d009b0b0b6986d8413eeec47480d7525e023be",
-          "size": 245626266
+          "name": "clash-party-linux-2.0.6-x64.pkg.tar.zst",
+          "sha256": "a5e83a9daf48e0929d88089c720511e86f1c4abaaa8ce2ff825b37220c12dd4b",
+          "size": 244747648
         },
         "linux-deb": {
-          "name": "clash-party-linux-2.0.5-amd64.deb",
-          "sha256": "277a9cd9d41c946dc1a1b52231a6b32d88fd874d041371518f7da02874b4cdc6",
-          "size": 204913880
+          "name": "clash-party-linux-2.0.6-amd64.deb",
+          "sha256": "fa193b553f90bc1d547db0c5cd4c8cd44f47f234e63c37b20ad769788b18901d",
+          "size": 204393024
         },
         "linux-rpm": {
-          "name": "clash-party-linux-2.0.5-x86_64.rpm",
-          "sha256": "915b56227533964a153b25b5ca0d4c3300a4f66bb04802ce373f2110dbc1cd5f",
-          "size": 167849047
+          "name": "clash-party-linux-2.0.6-x86_64.rpm",
+          "sha256": "b4ee88b8018ec6c912f90c9e2c416baec66c0dff3d79ee2fdfb958ffee4ce0b2",
+          "size": 171304177
         },
         "macos-arm": {
-          "name": "clash-party-macos-2.0.5-arm64.pkg",
-          "sha256": "3c2c595d7ac7c3df295da6c32ab6b970d31d2aa9c746b489daabc2851114d080",
-          "size": 246082466
+          "name": "clash-party-macos-2.0.6-arm64.pkg",
+          "sha256": "ebfdda1ce16f1784c23c35c44f014a09142bb4a64f584bcb1981cf4cd8290840",
+          "size": 242487032
         },
         "macos-intel": {
-          "name": "clash-party-macos-2.0.5-x64.pkg",
-          "sha256": "c12c59b82191a151df9e16248c2d3033a3c54b188da96b4aa1ba24c16008f2ca",
-          "size": 264392791
+          "name": "clash-party-macos-2.0.6-x64.pkg",
+          "sha256": "a6a92500c455d9f9876b94a6f70fa84fd9f2758a59c136270021042ce6683bca",
+          "size": 261152321
         },
         "windows-portable": {
-          "name": "clash-party-windows-2.0.5-x64-portable.7z",
-          "sha256": "1d06b90dcf7bfd0e75dd97392629e68fc96b3096f1213b4c37cc943d82e666f2",
-          "size": 177057188
+          "name": "clash-party-windows-2.0.6-x64-portable.7z",
+          "sha256": "4e88c2d0aef548eef74c902992deb647436ec6a3711e27f5bc1205b384f518df",
+          "size": 178010880
         },
         "windows-setup": {
-          "name": "clash-party-windows-2.0.5-x64-setup.exe",
-          "sha256": "f496eb22f3af1f65e99b447b25d287d3e95d31e7838c4d6e3c3475b41f79c48c",
-          "size": 209864254
+          "name": "clash-party-windows-2.0.6-x64-setup.exe",
+          "sha256": "6ae9dada62538ab3f0e2f71c937bc957def48f3c60d72867f500b4599bd804f1",
+          "size": 208676899
         }
       }
     },
@@ -95,57 +95,57 @@
     },
     "flclash": {
       "repo": "concord-net/FlClash",
-      "tag": "v0.9.6",
+      "tag": "v0.9.7",
       "targets": {
         "android-armv7": {
-          "name": "FlClash-0.9.6-android-armv7.apk",
-          "sha256": "d1d92711ecbe30fd53575aef55e86a33ba7e3c64f451bd1bbecc05138c76cf08",
-          "size": 47149755
+          "name": "FlClash-0.9.7-android-armv7.apk",
+          "sha256": "300d5e708d938d876e77ee4074c222428b4522550ed0cb7979a632b976d8c5ec",
+          "size": 47507360
         },
         "android-armv8": {
-          "name": "FlClash-0.9.6-android-arm64.apk",
-          "sha256": "016b7f7d947672f3771e5f753cc9da41f345422a82f40df326c806e0fa7401c1",
-          "size": 49437143
+          "name": "FlClash-0.9.7-android-arm64.apk",
+          "sha256": "691d481b8d6737070501470db54590cee123d3730170466b35f1615f61a8d5ce",
+          "size": 49893320
         },
         "android-x64": {
-          "name": "FlClash-0.9.6-android-amd64.apk",
-          "sha256": "a38c843e44191189b056dae6f61c0780b1f67ab4529ac2bdedcba15f041d7bd2",
-          "size": 51413531
+          "name": "FlClash-0.9.7-android-amd64.apk",
+          "sha256": "a23b66c6728c21e57736a3078ced6ac3116ade52fdd92ee62e906143f2c669d8",
+          "size": 51887588
         },
         "linux-appimage": {
-          "name": "FlClash-0.9.6-linux-amd64.AppImage",
-          "sha256": "b2f4e61ab60e7a27426de3a010ead98e5d5bab2f61195e1d9a1083f4fd6510c1",
-          "size": 57844928
+          "name": "FlClash-0.9.7-linux-amd64.AppImage",
+          "sha256": "d1aebb78ad5048439cd6a7db1cbe7db3bd1c472f37d2e792b8d43692db25711b",
+          "size": 58590400
         },
         "linux-deb": {
-          "name": "FlClash-0.9.6-linux-amd64.deb",
-          "sha256": "e5ebe87a9132f01922796ca0c36bebc8f57a669e66c853ec2e5e50afaceed239",
-          "size": 34911916
+          "name": "FlClash-0.9.7-linux-amd64.deb",
+          "sha256": "e4a6f40e77fd4d8653c98675012f2290602e8af73bde0f6e3750c62de740a999",
+          "size": 35560296
         },
         "linux-rpm": {
-          "name": "FlClash-0.9.6-linux-amd64.rpm",
-          "sha256": "e47e35c48f101f5c927376e343d0e270b7ce067bf99718e9b343f3ecf1052761",
-          "size": 49108656
+          "name": "FlClash-0.9.7-linux-amd64.rpm",
+          "sha256": "3c011d84d799c746cb03e75124a49f8730f2cb59eb2a854c5151c0e3b775fb2a",
+          "size": 49879079
         },
         "macos-arm": {
-          "name": "FlClash-0.9.6-macos-arm64.dmg",
-          "sha256": "ca57f25f2f24f5c5a1891951204a7ab1b41c4676b831ddeda8e8d27f0aa1a899",
-          "size": 45501660
+          "name": "FlClash-0.9.7-macos-arm64.dmg",
+          "sha256": "d7af796411493b5dbdd0771d48d7eb83bb2677da3470134a8255a466c889a498",
+          "size": 46557472
         },
         "macos-intel": {
-          "name": "FlClash-0.9.6-macos-amd64.dmg",
-          "sha256": "f7bd5b07b863c750656603ec85830f3a8d0389a779de2c5bdbaf4152b3cce408",
-          "size": 48845415
+          "name": "FlClash-0.9.7-macos-amd64.dmg",
+          "sha256": "b7cf75e422c5605ada6684858513569447968ee8c4623a4b5a0867fd2582712b",
+          "size": 49920166
         },
         "windows-portable": {
-          "name": "FlClash-0.9.6-windows-amd64-portable.zip",
-          "sha256": "e97f6081abb32f0ea2b9ad5a3ceb960d4b12fea7708e2df353f9a1f760826ddd",
-          "size": 57592013
+          "name": "FlClash-0.9.7-windows-amd64-portable.zip",
+          "sha256": "701ecf2e6e26b3eb703f1adc32283a72319a1f7b1a24f49857794c94a667edad",
+          "size": 58399361
         },
         "windows-setup": {
-          "name": "FlClash-0.9.6-windows-amd64-setup.exe",
-          "sha256": "06ed797ed4bfc830d8f9950813cdaeb57287fefcd3980fa9573f38fa4cb3c284",
-          "size": 37812520
+          "name": "FlClash-0.9.7-windows-amd64-setup.exe",
+          "sha256": "b7049d04a152ab7b0d8649eacf803b3ea4f8257c7417828e0506f33322c4efa0",
+          "size": 38246079
         }
       }
     },
@@ -238,27 +238,27 @@
     },
     "v2rayng": {
       "repo": "2dust/v2rayNG",
-      "tag": "2.4.6",
+      "tag": "2.4.7",
       "targets": {
         "android-armv7": {
-          "name": "v2rayNG_2.4.6_armeabi-v7a.apk",
-          "sha256": "cf7a8e2aba8a975528f96da1defd07871b01f110cad85c9cf68f0e3a38fe354c",
-          "size": 35369669
+          "name": "v2rayNG_2.4.7_armeabi-v7a.apk",
+          "sha256": "62ae03b4d3b9b64b30600f5dd3fad8189d53db946140b1493dfe841c8a9315ec",
+          "size": 35485273
         },
         "android-armv8": {
-          "name": "v2rayNG_2.4.6_arm64-v8a.apk",
-          "sha256": "bfb8549cd32763c4880bf2790743e87948d9f46467449f763041ad3cec0bed83",
-          "size": 34785463
+          "name": "v2rayNG_2.4.7_arm64-v8a.apk",
+          "sha256": "a3d543fe8558cdefce0dcdcc39b90b7fc271aabc9ccc50f79f9f96c7c7a78885",
+          "size": 34902315
         },
         "android-x64": {
-          "name": "v2rayNG_2.4.6_x86_64.apk",
-          "sha256": "c8b8e57447c4c323215b0cbc91e27f08fdbbaa814b386413c30641407117a143",
-          "size": 35881422
+          "name": "v2rayNG_2.4.7_x86_64.apk",
+          "sha256": "a9db4d6cb546cf094cac17fe2d9925006f781cba8dc72f10add97a52fef93ca2",
+          "size": 35997838
         }
       }
     }
   },
-  "last_release_tag": "v20261215",
+  "last_release_tag": "v20261221",
   "schema": 2,
-  "updated_at": "2026-12-15T14:48:27Z"
+  "updated_at": "2026-12-20T22:37:23Z"
 }

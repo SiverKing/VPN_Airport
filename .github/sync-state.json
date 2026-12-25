@@ -74,22 +74,22 @@
     },
     "clashmeta": {
       "repo": "MetaCubeX/ClashMetaForAndroid",
-      "tag": "v2.11.38",
+      "tag": "v2.11.39",
       "targets": {
         "android-armv7": {
-          "name": "cmfa-2.11.38-meta-armeabi-v7a-release.apk",
-          "sha256": "b6e40035e4745f66cf9fe26ccba36f7d5d2df08b82bfab4ba09550567b3b24c8",
-          "size": 47807725
+          "name": "cmfa-2.11.39-meta-armeabi-v7a-release.apk",
+          "sha256": "77b8802286a6a7e20bd069a556075ae2056826f7e1a46e36609409d922e2c683",
+          "size": 50113159
         },
         "android-armv8": {
-          "name": "cmfa-2.11.38-meta-arm64-v8a-release.apk",
-          "sha256": "8bb175599698c65590a16f58a0398e9ceef7c356a9cc6ba6b75edca007ea72ca",
-          "size": 47842472
+          "name": "cmfa-2.11.39-meta-arm64-v8a-release.apk",
+          "sha256": "1c35ee84dde491883e0a9df8200bb76a29481156333c3328ebe3c7b26033736b",
+          "size": 50107935
         },
         "android-x64": {
-          "name": "cmfa-2.11.38-meta-x86_64-release.apk",
-          "sha256": "24880b9b776097e2c302c41b05d56d8c629a688fb103de1615eaa929dc46ef4d",
-          "size": 49768600
+          "name": "cmfa-2.11.39-meta-x86_64-release.apk",
+          "sha256": "ca9e0dbd2f6534ebc856e252b7b9ae18f33728d6fa0fcc14c39635401ef0d0e7",
+          "size": 52161460
         }
       }
     },
@@ -151,52 +151,52 @@
     },
     "karing": {
       "repo": "KaringX/karing",
-      "tag": "v1.2.29.3210",
+      "tag": "v1.2.29.3212",
       "targets": {
         "android-arm": {
-          "name": "karing_1.2.29.3210_android_arm.apk",
-          "sha256": "9306c9b14e63d2b4ff025cb2c66be2bf5f52e71195ff4f25d4e8be53f6e75183",
-          "size": 107484314
+          "name": "karing_1.2.29.3212_android_arm.apk",
+          "sha256": "b12c6457e9782cccf669a224f3dc29960764e814420834a5446121736a9225a2",
+          "size": 107495918
         },
         "android-armv7": {
-          "name": "karing_1.2.29.3210_android_armeabi-v7a.apk",
-          "sha256": "514aef42bd8f8539cbf3c8d5f74ba3255fc4579cccff6d09016dd20b289df728",
-          "size": 61757744
+          "name": "karing_1.2.29.3212_android_armeabi-v7a.apk",
+          "sha256": "dba1c81e02ec6bf6f0a6075da5ed1c47793ce1cf90c1c62f713106c23f7952bc",
+          "size": 61762956
         },
         "android-armv8": {
-          "name": "karing_1.2.29.3210_android_arm64-v8a.apk",
-          "sha256": "c1654cff45e01092ca3ef564279dc75b01aff4d4eb222d9900f088626c3b6ffd",
-          "size": 61137014
+          "name": "karing_1.2.29.3212_android_arm64-v8a.apk",
+          "sha256": "dd066205edaf15153b5035b13f70f63a724433a49cdc39d4ce243e87e47a641a",
+          "size": 61143506
         },
         "linux-appimage": {
-          "name": "karing_1.2.29.3210_linux_amd64.AppImage",
-          "sha256": "a0c3da1b6fbd6255f70caa0b811e380e0d47d55f28f75e527ae5fa6e406d7c67",
-          "size": 116922872
+          "name": "karing_1.2.29.3212_linux_amd64.AppImage",
+          "sha256": "cf00d5992a679d86b42f83948be6de9250fefda05dc9e06bce49160d5a810b10",
+          "size": 116918776
         },
         "linux-deb": {
-          "name": "karing_1.2.29.3210_linux_amd64.deb",
-          "sha256": "1e73f96f5defdad9cdb00f19f1feebe8744778ffef3fd885e84adb5db75e8edf",
-          "size": 88465232
+          "name": "karing_1.2.29.3212_linux_amd64.deb",
+          "sha256": "4400da91ccd2f0b4d6e59a57fa717c60117780207344b40c711704e7c81cc21f",
+          "size": 88489134
         },
         "linux-rpm": {
-          "name": "karing_1.2.29.3210_linux_amd64.rpm",
-          "sha256": "7b0e25a51452caca1d3311d3a1b10e38ff712e4d4c47d959f7c811e3365255fd",
-          "size": 112480918
+          "name": "karing_1.2.29.3212_linux_amd64.rpm",
+          "sha256": "664bfd068b5f141a549880fb448d7e6e81f6b1f7d1f2bf597c1fa47ebd60d984",
+          "size": 112502516
         },
         "macos-universal": {
-          "name": "karing_1.2.29.3210_macos_universal.dmg",
-          "sha256": "581fa4aefb35b974bc31775d494572196002d9aaf4579861a9c9d93272c2a5fe",
-          "size": 120900603
+          "name": "karing_1.2.29.3212_macos_universal.dmg",
+          "sha256": "eae5b13a9695645dc906f0392eaa4b20c7d6370686e3ac746f63557127bdc97b",
+          "size": 120935875
         },
         "windows-portable": {
-          "name": "karing_1.2.29.3210_windows_x64.zip",
-          "sha256": "4cf4f3a0c24557d804192da214294465d3f138fd25c611490692100c80a364fe",
-          "size": 75748982
+          "name": "karing_1.2.29.3212_windows_x64.zip",
+          "sha256": "b7575866254c7064a39a8d3f85e9249a557eed7ef21dd95b6decf38d6de4245d",
+          "size": 75747893
         },
         "windows-setup": {
-          "name": "karing_1.2.29.3210_windows_x64.exe",
-          "sha256": "05361bffe87d5b204147242543dffd267627847d8430e2dc72001d76e54a64f1",
-          "size": 52605841
+          "name": "karing_1.2.29.3212_windows_x64.exe",
+          "sha256": "86aacd1d6eca97dd7d27d58d5fd6b458e2591245f71a44301857b2fbc2f61dbc",
+          "size": 52602104
         }
       }
     },
@@ -238,27 +238,27 @@
     },
     "v2rayng": {
       "repo": "2dust/v2rayNG",
-      "tag": "2.4.8",
+      "tag": "2.4.9",
       "targets": {
         "android-armv7": {
-          "name": "v2rayNG_2.4.8_armeabi-v7a.apk",
-          "sha256": "05662a9a9e92cd9621834d4fb27db261bd2f7025e3c24fa4d295e2dc6bcdf028",
-          "size": 35943559
+          "name": "v2rayNG_2.4.9_armeabi-v7a.apk",
+          "sha256": "90cfcebe70cb941f973a99e5fc28c7186a7252b7555206a40ebee89a6d537496",
+          "size": 35992759
         },
         "android-armv8": {
-          "name": "v2rayNG_2.4.8_arm64-v8a.apk",
-          "sha256": "42db034947630eb3dd9035d415de906e859449037d079757cc8b21839ca18c6a",
-          "size": 35368005
+          "name": "v2rayNG_2.4.9_arm64-v8a.apk",
+          "sha256": "fac24424e7dbea9e9f4dfae3311d66e107ccd2186e5ea8c3fbce93f2be04b48b",
+          "size": 35417205
         },
         "android-x64": {
-          "name": "v2rayNG_2.4.8_x86_64.apk",
-          "sha256": "99e0295b1502c9e0e26d58f3b798d1714e8cf45350c466708b2420f1a44fdd2f",
-          "size": 36470128
+          "name": "v2rayNG_2.4.9_x86_64.apk",
+          "sha256": "e872b3c580c1f19338f56e7d05f3fbb321b8bafc75635163cbe749c6d2602030",
+          "size": 36519328
         }
       }
     }
   },
-  "last_release_tag": "v20261224",
+  "last_release_tag": "v20261226",
   "schema": 2,
-  "updated_at": "2026-12-23T23:50:34Z"
+  "updated_at": "2026-12-25T23:34:33Z"
 }
